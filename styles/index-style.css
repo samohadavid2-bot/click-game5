@@ -1,0 +1,65 @@
+.title {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* מיכל הכפתורים בעמודה */
+.buttons {
+  position: absolute;
+  top: 35%; /* מתחת לכותרת */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+/* עיצוב בסיסי */
+button {
+  width: 180px;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* צבעים לפי רמות קושי */
+.easybtn {
+  background-color: #4CAF50; /* ירוק */
+}
+
+.mediumbtn {
+  background-color: #ffcc00; /* צהוב */
+  color: #333;
+}
+
+.hardbtn {
+  background-color: #ff5722; /* כתום-אדום */
+}
+
+.probtn {
+  background-color: #d50000; /* אדום כהה */
+}
+
+/* אפקט ריחוף */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}

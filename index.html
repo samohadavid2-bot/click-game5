@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"> <!-- קידוד תווים -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- התאמה למובייל -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- תאימות לדפדפנים ישנים של Internet Explorer -->
+
+    <title>Click game</title>
+
+    <link rel="stylesheet" href="styles/index-style.css">
+    <link rel="stylesheet" href="styles/general.css">
+
+</head>
+
+<body>
+
+    <h1>Volume</h1>
+    <audio class="audio" autoplay src="./music/happy-14585.mp3" loop></audio>
+
+    <input type="range" min="0" max="1" step="0.01" id="volumeSlider">
+
+    <p class="title">Click game</p>
+
+    <div class="buttons">
+        <button class="easybtn">Easey - 60 sec</button>
+        <button class="mediumbtn">Medium - 40 sec</button>
+        <button class="hardbtn">Hard - 20 sec</button>
+        <button class="probtn">Pro - 10 sec</button>
+
+        <script src="scripts/index-script.js"></script>
+    </div>
+
+</body>
+
+</html>

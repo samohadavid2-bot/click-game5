@@ -1,0 +1,150 @@
+.title {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+  align-items: center;
+  text-align: center;
+}
+
+.clickbtn {
+  display: block;
+  margin: 240px auto 0 auto;
+  /* יותר מרווח מהכותרת */
+  width: 250px;
+  /* רוחב גדול */
+  height: 250px;
+  /* גובה שווה לרוחב כדי שיהיה עגול */
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  background-color: #4CAF50;
+  /* ירוק */
+  border: none;
+  border-radius: 50%;
+  /* עגול מושלם */
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  line-height: 150px;
+  /* ממרכז את הטקסט אנכית */
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* אפקט לחיצה */
+.clickbtn:active {
+  transform: scale(0.95);
+  /* מראה שהכפתור נלחץ */
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.score {
+  margin-top: 30px;
+  /* רווח בין הכפתור לניקוד */
+  text-align: center;
+  /* מרכז את המספר */
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 46px;
+  /* גודל גדול וברור */
+  font-weight: bold;
+  color: #000;
+  /* שחור */
+}
+
+
+
+.container {
+  text-align: center;
+}
+
+
+/* הפופאפ עצמו */
+.popup {
+  width: 350px;
+  background: #ffffff;
+  border-radius: 20px;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.1);
+  text-align: center;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  visibility: hidden;
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+/* כשהפופאפ פתוח */
+.open-popup {
+  visibility: visible;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* כותרת הפופאפ */
+.title-popup {
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* עיצוב כללי לכפתורים */
+.popup button {
+  width: 80%;
+  margin: 10px 0;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  color: white;
+}
+
+/* כפתור Restart */
+.restartbtn {
+  background-color: #4CAF50;
+  /* ירוק */
+}
+
+.restartbtn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+/* כפתור Home */
+.homebtn {
+  background-color: #ff5252;
+  /* אדום */
+}
+
+.homebtn:hover {
+  background-color: #e04848;
+  transform: scale(1.05);
+}
+
+
+.hightScore {
+  margin-top: 20px; /* רווח מתחת לניקוד */
+  text-align: center; /* במרכז הדף */
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #555; /* אפור עדין */
+  letter-spacing: 1px;
+  text-transform: capitalize; /* אות ראשונה גדולה */
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+}
+

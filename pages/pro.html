@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8"> <!-- קידוד תווים -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- התאמה למובייל -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- תאימות לדפדפנים ישנים של Internet Explorer -->
+
+    <title>Click Game - pro</title>
+
+    <link rel="stylesheet" href="../styles/game.css">
+    <link rel="stylesheet" href="../styles/general.css">
+    `
+
+</head>
+
+<body>
+    <p class="hightScore"></p>
+
+    <p class="title">Pro Mode - you left 10 sec</p>
+
+    <div class="container">
+        <button class="clickbtn">click</button>
+        <audio class="pop" src="../music/juicy-bubble-pop-sfx-419513.mp3"></audio>
+
+        <div class="popup">
+            <h1 class="title-popup">Time is over!</h1>
+            <button class="restartbtn">Restart</button>
+            <button class="homebtn" onclick="
+            location.href='../index.html'
+            ">Back to home</button>
+        </div>
+
+    </div>
+
+
+    <p class="score">0</p>
+
+    <script src="../scripts/pro.js"></script>
+</body>
+
+</html>
